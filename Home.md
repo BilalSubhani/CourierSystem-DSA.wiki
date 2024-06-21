@@ -35,6 +35,36 @@ The Courier System project utilizes C++ and various DSA concepts to manage couri
   - `print`: Prints the adjacency list.
   - `dijkstras`: Implements Dijkstra's algorithm to find shortest paths.
 
+## Output
+- **Main Menu Options**:
+  - Option 1: Print the graph of cities and their connections.
+  - Option 2: Enter sender and receiver details.
+  - Option 3: Print sender and receiver details.
+  - Option 4: Check if a path exists between two cities.
+  - Option 5: Find the shortest path between two cities.
+  - Option 0: Exit the program.
+
+### Option 1
+
+![image](https://github.com/BilalSubhani/CourierSystem-DSA/assets/139504369/516f1085-424b-477e-abe7-e6766a673625)
+
+### Option 2
+
+![image](https://github.com/BilalSubhani/CourierSystem-DSA/assets/139504369/4d7815ea-e9aa-414f-9899-9e5f63ec17d7)
+
+### Option 3
+
+![image](https://github.com/BilalSubhani/CourierSystem-DSA/assets/139504369/60d7ae2d-4d9a-44f8-bc70-61cb8585cb34)
+
+### Option 4
+
+![image](https://github.com/BilalSubhani/CourierSystem-DSA/assets/139504369/3bcecbf9-b2c5-4955-97d4-bdef2644719d)
+
+### Option 5
+
+![image](https://github.com/BilalSubhani/CourierSystem-DSA/assets/139504369/83633d36-50d8-47f1-9335-57a9d57f9621)
+
+
 ## Future Enhancements
 
 - Real-time tracking integration.
@@ -47,7 +77,7 @@ The Courier System project utilizes C++ and various DSA concepts to manage couri
 1. Unordered maps
 2. Sets
 3. Pairs
-4. Stacks
+4. Strings
 5. Queues 
 
 ---
